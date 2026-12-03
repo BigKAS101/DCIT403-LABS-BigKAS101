@@ -1,0 +1,2 @@
+Model: groq/openai/gpt-oss-20b
+Reply: An AI system is an agent when it can perceive its environment through sensors and act upon it via effectors. It must have a decision‑making component—such as a policy or utility function—that maps observations to actions to pursue defined goals.

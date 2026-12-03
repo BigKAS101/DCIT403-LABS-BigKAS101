@@ -1,0 +1,11 @@
+Campus Info Bot (groq/openai/gpt-oss-20b) ready. Type 'exit' to quit.
+
+You: Bot: The Department of Computer Science is located at the School of Physical and Mathematical Sciences (SPMS) complex, near the Mathematics Department on Legon Main Campus.
+
+You: Bot: The Department of Computer Science’s office hours are Monday through Friday, from 8:00 AM to 5:00 PM.
+
+You: Bot: No, Balme Library is closed on Sundays.
+
+You: Bot: I don’t have that information in the campus facts.
+
+You: Bot: Goodbye!
